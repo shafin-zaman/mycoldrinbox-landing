@@ -1,0 +1,49 @@
+/* Variable font imports */
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/dm-sans';
+
+/* Alias Figma-generated font-family names to real fonts */
+@font-face {
+  font-family: 'Inter:Regular';
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Inter:Medium';
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Inter:SemiBold';
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Inter:Bold';
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Google Sans Flex → DM Sans (closest available substitute) */
+@font-face {
+  font-family: 'Google_Sans_Flex:Regular';
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-opsz-normal.woff2') format('woff2-variations');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Google_Sans_Flex:Medium';
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-opsz-normal.woff2') format('woff2-variations');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Google_Sans_Flex:Bold';
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-opsz-normal.woff2') format('woff2-variations');
+  font-weight: 700;
+  font-style: normal;
+}
